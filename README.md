@@ -40,6 +40,7 @@ requirements.txt, .gitignore
 | Id | Business question |
 |---|---|
 | validation | Can we trust the data? |
+| validation_detail | How large and widespread is the signup-date problem? |
 | a | Headline KPIs (as recorded and validated) |
 | b | Monthly transactions, GMV, MAU and sign-ups |
 | c | County performance |
