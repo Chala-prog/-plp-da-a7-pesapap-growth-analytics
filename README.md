@@ -25,6 +25,18 @@ jupyter nbconvert --to notebook --execute --inplace pesapap_analysis.ipynb
 ```
 The notebook builds `pesapap.db` (git-ignored) from the CSVs, runs every query in `sql/queries.sql` through `pd.read_sql`, and rewrites `reports/kpi_scorecard.png`. If the CSVs are missing, the notebook runs `generate_data.py` itself. Do not change the seed. SQL is written for SQLite.
 
+## Required files and the `.gitignore`
+`README.md`, `generate_data.py`, `sql/queries.sql`, `pesapap_analysis.ipynb`, `reports/growth_memo.md`, `.gitignore` and `requirements.txt` are all in the repository. The `.gitignore` is a hidden file (its name starts with a dot) and contains:
+```
+*.db
+users.csv
+transactions.csv
+experiment.csv
+.ipynb_checkpoints/
+__pycache__/
+```
+The CSVs and `pesapap.db` are generated, so they are excluded; run `python generate_data.py` to recreate them.
+
 ## Files
 ```
 README.md                       this file
