@@ -4,3 +4,5 @@ transactions.csv
 experiment.csv
 .ipynb_checkpoints/
 __pycache__/
+*.zip
+check_a7*.py
