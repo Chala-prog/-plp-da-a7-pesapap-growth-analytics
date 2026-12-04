@@ -6,3 +6,5 @@ experiment.csv
 __pycache__/
 *.zip
 check_a7*.py
+*.zip
+check_a7*.py
